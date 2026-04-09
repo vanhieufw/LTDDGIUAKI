@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "32876219968",
+    "firebase_url": "https://ltddgiuaki-c147e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "ltddgiuaki-c147e",
+    "storage_bucket": "ltddgiuaki-c147e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32876219968:android:a0672aa615368912b859a5",
+        "android_client_info": {
+          "package_name": "com.example.ltddgiuaki"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "32876219968-i87k6dei33kutel1b23am6tlhnmqggmi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbJBy7dFOlR83FhhQE1j4lsmxxKbmv6Fc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "32876219968-i87k6dei33kutel1b23am6tlhnmqggmi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
